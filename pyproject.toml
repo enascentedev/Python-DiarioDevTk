@@ -1,0 +1,8 @@
+[project]
+name = "diariodevtk"
+version = "0.1.0"
+description = "DiarioDevTk - diario de desenvolvimento"
+requires-python = ">=3.10"
+dependencies = [
+  "pyinstaller==6.3.0",
+]

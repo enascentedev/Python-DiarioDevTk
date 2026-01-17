@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+.Python
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+.ENV/
+env.bak/
+venv.bak/
+
+# Ferramentas/linters/testes
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# IDEs/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# PyInstaller
+build/
+dist/
+
+# Logs
+*.log
