@@ -1,1 +1,2 @@
+pyodbc==4.0.39
 pyinstaller==6.3.0

@@ -1,0 +1,18 @@
+{
+  "connection": {
+    "server": "localhost",
+    "database": "LoanOps",
+    "driver": "ODBC Driver 17 for SQL Server",
+    "encrypt": false,
+    "trust_server_certificate": true,
+    "use_integrated_security": false,
+    "connect_timeout_seconds": 5
+  },
+  "update_check": {
+    "version_url_or_path": "\\\\SERVER\\share\\loanstore\\version.json"
+  },
+  "app": {
+    "page_size": 100,
+    "query_timeout_seconds": 15
+  }
+}
